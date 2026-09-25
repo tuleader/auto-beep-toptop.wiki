@@ -32,7 +32,7 @@ Không có gì được gửi tới tác giả. Gỡ app **không** xoá thư m�
 
 ## Nâng cấp
 
-Tải bộ cài mới và chạy đè; dữ liệu giữ nguyên. Nếu điều khoản có phiên bản mới, app sẽ hỏi đồng ý lại.
+Tải bộ cài mới và chạy đè; dữ liệu giữ nguyên. Điều khoản chỉ hỏi một lần lúc cài; bản cập nhật (nếu có) xem lại ở liên kết *Điều khoản* cuối thanh bên.
 
 ## Gỡ cài đặt
 

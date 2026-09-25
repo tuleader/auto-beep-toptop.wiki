@@ -54,7 +54,7 @@ username|password|2fa|email|pass_email|cookie|proxy
 | **Cần xác minh** | TikTok đòi xác minh (OTP/2FA/captcha) mà chưa xong |
 | **Chưa kiểm tra** | không đọc được trạng thái (mạng/proxy) — app giữ nguyên |
 
-**Cập nhật thông tin:** chọn một tài khoản → *Cập nhật thông tin* (hoặc nhấp đúp vào dòng) để đổi mật khẩu, email, mật khẩu email, mã 2FA, ghi chú. Chọn nhiều tài khoản → ô nào nhập thì ghi cho tất cả, ô để trống giữ nguyên.
+**Cập nhật thông tin:** chọn một tài khoản → *Cập nhật thông tin* (hoặc nhấp đúp vào dòng) để đổi mật khẩu, email, mật khẩu email, mã 2FA, ghi chú. Mỗi lần chỉ sửa được **một** tài khoản: chọn nhiều thì nút này tắt.
 
 **Gán proxy:** chọn tài khoản → *Gán proxy* → chọn chế độ: *một proxy – một tài khoản*, *chia đều xoay vòng*, *một proxy – N tài khoản*, *ngẫu nhiên*. Nút đỏ *Bỏ proxy* gỡ proxy khỏi các tài khoản đã chọn.
 
