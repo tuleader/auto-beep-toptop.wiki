@@ -56,7 +56,7 @@ username|password|2fa|email|pass_email|cookie|proxy
 
 **Cập nhật thông tin:** chọn một tài khoản → *Cập nhật thông tin* (hoặc nhấp đúp vào dòng) để đổi mật khẩu, email, mật khẩu email, mã 2FA, ghi chú. Mỗi lần chỉ sửa được **một** tài khoản: chọn nhiều thì nút này tắt.
 
-**Gán proxy:** chọn tài khoản → *Gán proxy* → chọn chế độ: *một proxy – một tài khoản*, *chia đều xoay vòng*, *một proxy – N tài khoản*, *ngẫu nhiên*. Nút đỏ *Bỏ proxy* gỡ proxy khỏi các tài khoản đã chọn.
+**Gán proxy:** làm ở trang **Proxy tĩnh**: chọn các proxy → *Gán cho tài khoản* → tick các tài khoản sẽ nhận → chọn chế độ: *một proxy – một tài khoản*, *chia đều xoay vòng*, *một proxy – N tài khoản*, *ngẫu nhiên*. Tài khoản đã có proxy sẽ được đổi sang proxy mới.
 
 **Tài khoản không có proxy** vẫn chạy được bằng IP thật của máy: app hỏi xác nhận và khuyến nghị **không quá 10 tài khoản** như vậy trên một IP. Proxy đang *Die* thì app từ chối chạy.
 
