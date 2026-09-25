@@ -133,7 +133,6 @@ username|password|2fa|email|pass_email|cookie|proxy
 **Running**
 - **START BEEPING**: the app asks for confirmation, then opens N windows (N = *Threads* in Settings), tiled on screen.
 - **STOP**: finishes the current step, then closes the browsers.
-- **Schedule**: pick a time → *Schedule*. The schedule only survives while the app stays open.
 
 **Reading results**: the bottom table shows each account's current phase (opening browser, checking session, logging in, **waiting for your code · countdown**, Beeping, closing), **Beep confirmed / sent**, the latest video, and any error.
 

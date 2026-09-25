@@ -97,7 +97,6 @@ Dán kho câu, **mỗi dòng một câu**, hoặc *Nạp từ file .txt* (UTF-8)
 ### Chạy
 - **BẮT ĐẦU BEEP**: app hỏi xác nhận rồi mở N cửa sổ (N = *Số luồng* trong Cài đặt), xếp lưới trên màn hình.
 - **DỪNG**: kết thúc sau bước hiện tại, đóng trình duyệt.
-- **Hẹn giờ**: chọn thời điểm → *Hẹn giờ*. Lịch chỉ giữ khi app còn mở.
 
 ### Đọc kết quả
 Bảng dưới cùng hiện từng tài khoản: pha đang làm (mở trình duyệt, kiểm tra phiên, đăng nhập, **chờ bạn nhập mã · đếm ngược**, đang Beep, đóng), **Beep xác nhận / gửi**, video gần nhất, lỗi.
