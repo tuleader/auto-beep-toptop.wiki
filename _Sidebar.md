@@ -5,6 +5,7 @@
 - [[Hướng dẫn sử dụng]]
 - [[Điều khoản sử dụng]]
 - [[Câu hỏi thường gặp]]
+- 🇬🇧 [[English guide|English-guide]]
 
 ---
 - [⬇ Tải bản mới nhất](https://github.com/tuleader/auto-beep-toptop/releases/latest)

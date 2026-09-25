@@ -1,7 +1,7 @@
 # Câu hỏi thường gặp
 
 **Chip Captcha báo "hết lượt — cần token".**
-Gói giải captcha của tác giả đã hết lượt hoặc hết hạn. Hai cách: (1) ủng hộ tác giả để nạp thêm lượt cho mọi người; (2) vào *Cài đặt → Token captcha dự phòng*, dán API key omocaptcha của bạn, bấm *Kiểm tra*.
+Gói giải captcha của tác giả đã hết lượt hoặc hết hạn. Hai cách: (1) vào *Cài đặt → Token captcha dự phòng*, dán API key omocaptcha của bạn, bấm *Kiểm tra*; (2) chờ tác giả tự nạp lại gói mặc định.
 
 **Tài khoản báo "Chưa kiểm tra" dù đã bấm kiểm tra.**
 App không vào được TikTok qua proxy (proxy lỗi, hết giờ) nên **không kết luận** gì về tài khoản. Kiểm tra lại proxy ở tab Proxy tĩnh rồi chạy lại.
@@ -29,3 +29,18 @@ Còn, vì thư mục `%APPDATA%\AutoBeepTopTop` không bị xoá khi gỡ.
 
 **Tôi cần hỗ trợ.**
 Nhắn Facebook: https://www.facebook.com/100017717225379 — kèm ảnh màn hình và nội dung nhật ký (tab Beep, khung đen dưới cùng).
+
+## App báo "đã ghi nhận" nhưng người khác không thấy bình luận?
+
+Đây là TikTok **ẩn bình luận của tài khoản đó với mọi người khác** (chỉ chính chủ nhìn thấy), không phải app gửi hỏng.
+Đo ngày 25/09/2026 trên cùng một video: tài khoản "farm" gửi xong, app đọc lại thấy, tổng bình luận trong phiên của nó tăng
+318→319, nhưng tài khoản khác mở video vẫn thấy 318 và không có câu đó; tài khoản thật gửi thì tổng tăng 317→318 và ai cũng thấy.
+
+Cách nhận biết: mở video bằng **một tài khoản khác** (hoặc trình duyệt ẩn danh) và tìm câu vừa gửi. Cách giảm: dùng tài khoản
+có lịch sử hoạt động thật, proxy sạch, nội dung không lặp lại và không quá quảng cáo, nhịp Beep chậm.
+
+## Đang chạy thì báo "Đăng nhập đã hết hạn"?
+
+TikTok đã huỷ phiên đăng nhập giữa chừng. App tự đăng nhập lại bằng mật khẩu (và mã 2FA nếu có) rồi gửi lại câu đó một lần;
+nếu đăng nhập lại thất bại, job dừng và tài khoản được đánh dấu để bạn xử lý. TikTok giới hạn khoảng 3 lần đăng nhập /10 phút
+trên cùng một IP — gặp "Lỗi máy chủ nội bộ" thì đợi hơn 10 phút rồi chạy lại.

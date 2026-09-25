@@ -74,29 +74,29 @@ username|password|2fa|email|pass_email|cookie|proxy
 - *Không Beep lại video đã Beep*: dựa trên nhật ký của từng tài khoản qua mọi lần chạy.
 
 ### Tài khoản Beep
-Tick các tài khoản sẽ chạy. Tài khoản không có proxy được đánh dấu **IP thật**; proxy Die thì không chọn được.
+Tick các tài khoản sẽ chạy. Chỉ tài khoản có proxy mới chọn được; tài khoản không có proxy hoặc proxy Die không hiện trong danh sách chọn.
 
 ### Phong cách Beep
-- *Beep kết hợp biểu tượng cảm xúc*: thêm một emoji ngẫu nhiên cuối câu.
+- *Beep kết hợp biểu tượng cảm xúc*: thêm một emoji ngẫu nhiên vui vẻ hoặc tức giận cuối câu.
 - *Tự động tag chủ video*: thêm `@uid` đầu câu (chỉ khi Beep theo UID).
-- *Beep không thương tiếc: mỗi video từ … đến … câu*: nhiều câu trên cùng video.
-- *Chọn câu*: ngẫu nhiên hoặc theo thứ tự (xoay vòng).
+- *Xem video / thả tym trước khi Beep*: tuỳ chọn tương tác thật trước khi gửi bình luận.
+- *Chọn câu*: ngẫu nhiên hoặc theo thứ tự (xoay vòng); câu đã gửi tự xoá khỏi kho.
 
 ### Cấu hình nội dung
 Dán kho câu, **mỗi dòng một câu**, hoặc *Nạp từ file .txt* (UTF-8). Tiếng Việt có dấu và emoji đều được gõ nguyên vẹn bằng bàn phím thật.
 
 ### Nâng cao
-- Luôn dùng proxy riêng của tài khoản, tự giải captcha, tự dừng tài khoản bị khoá — bật sẵn.
+- Beep chỉ chạy tài khoản có proxy riêng; tài khoản không có proxy bị **bỏ qua kèm thông báo** — không có tuỳ chọn chạy bằng IP thật của máy.
+- Tự giải captcha, tự dừng tài khoản bị khoá — bật sẵn.
 - *Tự động dừng khi captcha không giải được*: một captcha không qua được sẽ dừng cả đợt.
 
 ### Thời gian Beep
-- Chạy trong 1 / 15 / 30 / 60 phút hoặc không ngừng nghỉ (hết giờ thì dừng sau bước hiện tại).
+- Chọn một trong hai chế độ chạy: **Beep không thương tiếc** (mỗi video từ … đến … cmt rồi chuyển video kế) hoặc **Beep không ngừng nghỉ** (chạy lặp tới khi hết kho câu).
 - *Beep sau mỗi từ … đến … giây*: nghỉ ngẫu nhiên giữa hai câu.
 
 ### Chạy
 - **BẮT ĐẦU BEEP**: app hỏi xác nhận rồi mở N cửa sổ (N = *Số luồng* trong Cài đặt), xếp lưới trên màn hình.
 - **DỪNG**: kết thúc sau bước hiện tại, đóng trình duyệt.
-- **Diễn tập**: đi hết quy trình mở trang, chọn video, chọn câu nhưng **không gõ, không gửi** gì.
 - **Hẹn giờ**: chọn thời điểm → *Hẹn giờ*. Lịch chỉ giữ khi app còn mở.
 
 ### Đọc kết quả
@@ -134,4 +134,4 @@ Với hộp thư **mail.tm** (và các domain của mail.tm), app tự đọc m�
 
 ## 6. Ủng hộ tác giả
 
-Nút **Ủng hộ tác giả** ở thanh bên mở banner có mã VietQR (TPBank · TA NGOC TU · 0066 6777 888) và số lượt captcha còn lại của gói tác giả. Ủng hộ là tự nguyện, không kèm quyền lợi.
+Nút **Ủng hộ tác giả** ở thanh bên mở banner giải thích: đóng góp là kinh phí để tác giả nuôi AI và ra mắt bản v2, kèm mã VietQR (TPBank · TA NGOC TU · 0066 6777 888, nội dung `Moi cafe Auto Beep Toptop` điền sẵn) và số lượt captcha còn lại của gói tác giả (thông tin tham khảo, không phải lý do ủng hộ). Ủng hộ là tự nguyện, không kèm quyền lợi.
