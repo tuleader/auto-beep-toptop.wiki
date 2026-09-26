@@ -74,7 +74,7 @@ username|password|2fa|email|pass_email|cookie|proxy
 - *Không Beep lại video đã Beep*: dựa trên nhật ký của từng tài khoản qua mọi lần chạy.
 
 ### Tài khoản Beep
-Tick các tài khoản sẽ chạy. Chỉ tài khoản có proxy mới chọn được; tài khoản không có proxy hoặc proxy Die không hiện trong danh sách chọn.
+Tick các tài khoản sẽ chạy. Mặc định chỉ tài khoản có proxy mới chọn được (tuỳ chọn *Chỉ chạy tài khoản đã gắn proxy* ở mục Nâng cao); tắt tuỳ chọn này thì tài khoản không có proxy cũng chọn được và chạy bằng IP thật của máy (nhãn *IP thật*). Proxy Die thì không bao giờ chọn được.
 
 ### Phong cách Beep
 - *Beep kết hợp biểu tượng cảm xúc*: thêm một emoji ngẫu nhiên vui vẻ hoặc tức giận cuối câu.
@@ -86,7 +86,9 @@ Tick các tài khoản sẽ chạy. Chỉ tài khoản có proxy mới chọn đ
 Dán kho câu, **mỗi dòng một câu**, hoặc *Nạp từ file .txt* (UTF-8). Tiếng Việt có dấu và emoji đều được gõ nguyên vẹn bằng bàn phím thật.
 
 ### Nâng cao
-- Beep chỉ chạy tài khoản có proxy riêng; tài khoản không có proxy bị **bỏ qua kèm thông báo** — không có tuỳ chọn chạy bằng IP thật của máy.
+- *Chỉ chạy tài khoản đã gắn proxy* (bật sẵn): tài khoản không có proxy bị **bỏ qua kèm thông báo**. Tắt đi thì tài khoản đó chạy bằng IP thật của máy — nên giữ không quá 10 tài khoản như vậy.
+- *Tự xoá cmt đã gửi khỏi kho*: câu rời kho ngay khi TikTok đã nhận yêu cầu đăng (chế độ *không ngừng nghỉ* luôn bật). *Tự xoá link/UID sau khi Beep thành công*: mục tiêu rời danh sách khi bình luận đọc lại được trên trang. Cả hai vẫn chạy khi bạn đang ở trang khác của app.
+- Sau khi Beep, trình duyệt **luôn ở lại đúng video vừa bình luận** từ … đến … giây (tối thiểu 3) rồi mới chuyển mục tiêu kế.
 - Tự giải captcha, tự dừng tài khoản bị khoá — bật sẵn.
 - *Tự động dừng khi captcha không giải được*: một captcha không qua được sẽ dừng cả đợt.
 
