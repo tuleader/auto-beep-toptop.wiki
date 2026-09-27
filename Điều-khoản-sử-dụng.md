@@ -1,6 +1,6 @@
 # Điều khoản sử dụng Auto Beep TopTop
 
-Phiên bản: 2026-09-25.3
+Phiên bản: 2026-09-27.5
 
 Điều khoản này là thoả thuận giữa bạn ("Người dùng") và tác giả phần mềm Auto Beep TopTop ("Tác giả") về việc sử dụng phần mềm Auto Beep TopTop ("Phần mềm"). Bạn cần đọc kỹ toàn bộ nội dung. Bằng cách nhấn "Đồng ý", bạn xác nhận đã đọc, hiểu và chấp thuận. Nếu không đồng ý, Phần mềm sẽ đóng lại và bạn không được sử dụng.
 
@@ -51,59 +51,15 @@ Bạn chịu hoàn toàn trách nhiệm trước pháp luật về nội dung b�
 - Giải captcha dùng dịch vụ của bên thứ ba (omocaptcha). Gói dịch vụ mặc định do Tác giả chi trả và duy trì bằng đóng góp tự nguyện; khi hết lượt, tính năng này có thể tạm dừng cho tới khi được nạp lại hoặc bạn nhập khoá riêng. Đây không phải lỗi của Phần mềm và không phải căn cứ khiếu nại.
 - Các thành phần mã nguồn mở đi kèm (Electron, Chromium, playwright-core, better-sqlite3 và các thư viện khác) thuộc giấy phép riêng của từng thành phần; giấy phép được lưu kèm trong bộ cài.
 
-## 6. Quyền sở hữu trí tuệ
+## 6. Trách nhiệm và luật áp dụng
 
-- Mã nguồn, thiết kế giao diện, tên gọi, biểu tượng Auto Beep TopTop thuộc quyền tác giả của Tác giả, được bảo hộ theo Luật Sở hữu trí tuệ.
-- Bạn được cấp quyền sử dụng Phần mềm không độc quyền, không chuyển nhượng, cho mục đích cá nhân. Bạn không được bán, cho thuê, đóng gói lại thành sản phẩm khác, gỡ bỏ thông báo quyền tác giả, hay tuyên bố Phần mềm là của mình.
-- Bạn không được dùng tên, biểu tượng của Phần mềm hay của Tác giả để quảng cáo dịch vụ của bạn khi chưa có sự đồng ý bằng văn bản.
+- Phần mềm miễn phí và được cung cấp "như hiện tại": Tác giả không bảo đảm Phần mềm chạy liên tục, không lỗi, hay đạt một kết quả cụ thể; Phần mềm có thể ngừng hoạt động khi TikTok thay đổi giao diện hoặc chính sách.
+- Trong phạm vi pháp luật cho phép, Tác giả không chịu trách nhiệm về thiệt hại phát sinh từ việc dùng Phần mềm (mất tài khoản, mất dữ liệu, bị nền tảng xử phạt…). Bạn tự chịu trách nhiệm về cách bạn dùng Phần mềm và nội dung bạn tạo ra.
+- Đóng góp qua mục "Ủng hộ tác giả" là tự nguyện, không phải khoản thanh toán mua Phần mềm hay dịch vụ và không được hoàn lại. Hỗ trợ được cung cấp qua Facebook của Tác giả theo khả năng, không cam kết thời gian phản hồi.
+- Tác giả có thể cập nhật Phần mềm hoặc điều khoản này; phiên bản mới được ghi số hiệu, công bố trên GitHub và xem được trong Phần mềm. Tiếp tục dùng Phần mềm là chấp thuận phiên bản mới; không đồng ý thì dừng dùng và gỡ Phần mềm.
+- Điều khoản này theo pháp luật Việt Nam; tranh chấp được giải quyết bằng thương lượng trước, không được thì tại Toà án có thẩm quyền tại Việt Nam. Bản tiếng Việt là bản có giá trị.
 
-## 7. Không bảo hành; giới hạn trách nhiệm
-
-- Phần mềm được cung cấp "NHƯ HIỆN TẠI" và "TUỲ KHẢ NĂNG SẴN CÓ", không kèm bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý, về tính phù hợp cho một mục đích cụ thể, tính liên tục, không lỗi, hay kết quả đạt được. Phần mềm có thể ngừng hoạt động khi TikTok thay đổi giao diện hoặc chính sách.
-- Trong phạm vi tối đa pháp luật cho phép, Tác giả không chịu trách nhiệm cho bất kỳ thiệt hại trực tiếp, gián tiếp, ngẫu nhiên, đặc biệt hay hệ quả nào (mất tài khoản, mất dữ liệu, mất doanh thu, mất cơ hội kinh doanh, bị nền tảng xử phạt) phát sinh từ việc dùng hoặc không dùng được Phần mềm, kể cả khi đã được cảnh báo về khả năng xảy ra.
-- Vì Phần mềm miễn phí, tổng trách nhiệm của Tác giả (nếu có) trong mọi trường hợp không vượt quá 0 đồng. Điều này không loại trừ trách nhiệm mà pháp luật không cho phép loại trừ.
-- Bạn đồng ý bảo vệ và bồi hoàn cho Tác giả trước mọi khiếu nại, yêu cầu của bên thứ ba phát sinh từ việc bạn vi phạm điều khoản này hoặc pháp luật khi dùng Phần mềm.
-
-## 8. Hỗ trợ, đóng góp và hoàn tiền
-
-- Hỗ trợ và hướng dẫn sử dụng được cung cấp qua Facebook của Tác giả (https://www.facebook.com/100017717225379) theo khả năng của Tác giả, không có cam kết thời gian phản hồi và không có hotline.
-- Mọi đóng góp qua mục "Ủng hộ tác giả" là tự nguyện, không phải khoản thanh toán để mua Phần mềm hay dịch vụ, không kèm bất kỳ quyền lợi, cam kết hay ưu tiên nào, và không được hoàn lại.
-- Vì không có khoản thu bắt buộc, không áp dụng chính sách bảo hành có thu phí hay hoàn tiền; các quyền theo pháp luật của bạn (nếu có) vẫn được giữ nguyên.
-
-## 9. Cập nhật, tạm ngừng, chấm dứt
-
-- Tác giả có thể phát hành bản cập nhật, thay đổi hoặc gỡ bỏ tính năng, ngừng phát triển hoặc ngừng duy trì dịch vụ captcha bất kỳ lúc nào mà không cần báo trước.
-- Bạn có thể chấm dứt bằng cách gỡ Phần mềm. Tác giả có thể chấm dứt quyền sử dụng của bạn nếu bạn vi phạm điều khoản này.
-- Các điều khoản về sở hữu trí tuệ, giới hạn trách nhiệm, bồi hoàn và luật áp dụng tiếp tục có hiệu lực sau khi chấm dứt.
-
-## 10. Thay đổi điều khoản
-
-- Tác giả có thể sửa đổi điều khoản này để phù hợp với pháp luật hoặc thay đổi của Phần mềm. Phiên bản mới được ghi số hiệu và ngày, công bố tại trang GitHub của Phần mềm và hiện lại trong Phần mềm.
-- Bạn cần đồng ý lại với phiên bản mới trước khi tiếp tục sử dụng. Nếu không đồng ý, bạn dừng sử dụng và gỡ Phần mềm.
-
-## 11. Luật áp dụng và giải quyết tranh chấp
-
-- Điều khoản này được điều chỉnh bởi pháp luật Việt Nam. Người dùng ngoài Việt Nam phải tuân thủ cả pháp luật nước sở tại.
-- Mọi tranh chấp trước hết được giải quyết bằng thương lượng, hoà giải qua kênh liên hệ ở mục Liên hệ. Không đạt được thoả thuận thì đưa ra Toà án có thẩm quyền tại Việt Nam.
-- Nếu một phần của điều khoản bị vô hiệu, các phần còn lại vẫn giữ nguyên hiệu lực. Điều khoản này là toàn bộ thoả thuận giữa bạn và Tác giả về Phần mềm. Bản tiếng Việt là bản có giá trị.
-- Tác giả không chịu trách nhiệm khi không thể thực hiện nghĩa vụ vì sự kiện bất khả kháng (thiên tai, dịch bệnh, sự cố hạ tầng Internet, thay đổi của nền tảng bên thứ ba).
-
-## 12. Căn cứ pháp lý
-
-Điều khoản này được soạn theo các văn bản đang có hiệu lực tại thời điểm ban hành:
-
-- Bộ luật Dân sự 2015 (số 91/2015/QH13).
-- Luật An ninh mạng 2018 (số 24/2018/QH14, hiệu lực 01/01/2019).
-- Luật Sở hữu trí tuệ 2005, sửa đổi bổ sung 2009, 2019, 2022 (Luật số 07/2022/QH15, hiệu lực 01/01/2023).
-- Luật Giao dịch điện tử 2023 (số 20/2023/QH15, hiệu lực 01/07/2024) — chấp thuận điện tử bằng thao tác "Đồng ý" trong Phần mềm có giá trị pháp lý.
-- Luật Bảo vệ quyền lợi người tiêu dùng 2023 (số 19/2023/QH15, hiệu lực 01/07/2024).
-- Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng dịch vụ Internet và thông tin trên mạng (hiệu lực 25/12/2024, thay thế Nghị định 72/2013/NĐ-CP).
-- Luật Bảo vệ dữ liệu cá nhân 2025 (số 91/2025/QH15, hiệu lực 01/01/2026, thay thế Nghị định 13/2023/NĐ-CP).
-- Luật Công nghiệp công nghệ số 2025 (số 71/2025/QH15, hiệu lực 01/01/2026).
-
-Khi văn bản nêu trên được thay thế hoặc sửa đổi, điều khoản này được hiểu theo văn bản mới tương ứng cho tới khi được cập nhật.
-
-## 13. Đồng ý
+## 7. Đồng ý
 
 Bằng cách nhấn "Đồng ý", bạn xác nhận đã đọc, hiểu và chấp thuận toàn bộ điều khoản trên, và xác nhận đáp ứng điều kiện ở mục 2. Nếu không đồng ý, hãy nhấn "Không đồng ý" — Phần mềm sẽ đóng lại.
 
