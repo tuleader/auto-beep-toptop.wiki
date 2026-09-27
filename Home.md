@@ -2,7 +2,7 @@
 
 🇬🇧 **English speaker?** Read the condensed [[English guide|English-guide]] (Install + Usage + FAQ on one page). The rest of this wiki is in Vietnamese, which is also the language with legal effect for the [[Điều khoản sử dụng]].
 
-**Bình luận TikTok tự động, chạy hoàn toàn trên máy bạn.** Quản lý tài khoản · Proxy tĩnh · Beep theo UID / theo video · Trình duyệt chống phát hiện · Giải captcha tích hợp sẵn.
+**Bình luận TikTok tự động, chạy hoàn toàn trên máy bạn.** Quản lý tài khoản · Proxy tĩnh · Beep theo UID / theo video · Profile riêng cho từng tài khoản · Giải captcha tích hợp sẵn.
 
 | Bạn muốn | Đọc trang |
 |---|---|

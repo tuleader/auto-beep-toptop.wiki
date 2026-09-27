@@ -12,7 +12,7 @@
 |---|---|---|
 | OS | Windows 10 64-bit | Windows 11 |
 | RAM | 8 GB | 16 GB+ (each parallel browser window costs 300–500 MB) |
-| Free disk | 1.5 GB | 3 GB (browser profile per account adds up) |
+| Free disk | ≈1 GB for the app + about 300 MB per account | A few hundred MB extra for each account you add (a browser profile measured ~290 MB per account) |
 | Network | A stable Internet connection | A static proxy per account |
 | Other | No need to install Chrome (Beep Browser is bundled). To use your machine's Google Chrome instead, it must already be installed. |
 
@@ -31,12 +31,12 @@ Everything is stored under `%APPDATA%\AutoBeepTopTop` (quick link: **Settings �
 | Folder / file | Contents |
 |---|---|
 | `auto-beep-toptop.sqlite` | accounts, proxies, settings, Beep log |
-| `profiles\<account>` | each account's own browser profile (cookies, cache) |
-| `diagnostics\` | screenshot + HTML captured when a Beep comment can't be read back |
+| `profiles\<account>` | each account's own browser profile (cookies, cache, login session). Deleting an account in the app deletes this profile permanently |
+| `diagnostics\` | screenshot + HTML captured when a step fails (login, no comment box, captcha…) — attach these when reporting a bug |
 
 Nothing is sent to the author. Uninstalling the app does **not** delete this folder — you remove it yourself if you want to.
 
-**Upgrading**: download the new installer and run it over the old install; your data is kept. The terms are only asked once, at install; if a later version changes them, you'll see the update via the *Terms* link at the bottom of the sidebar.
+**Upgrading**: download the new installer and run it over the old install; your data is kept. If a new version ships new terms (a different version number), the app shows them again and asks you to accept before you continue. The current terms are always viewable via the *Terms* link at the bottom of the sidebar.
 
 **Uninstalling**: Windows *Settings → Apps → Auto Beep TopTop → Uninstall*, or run `Uninstall Auto Beep TopTop.exe` inside the install folder.
 
@@ -117,12 +117,12 @@ username|password|2fa|email|pass_email|cookie|proxy
 - Adds a random happy or angry emoji at the end of the comment (optional).
 - *Automatically tag the video owner*: adds `@uid` at the start (UID mode only).
 - *Watch the video / like before Beeping*: optional real engagement before commenting.
-- *Pick comment*: random or in order (round robin); a sent comment is removed from the bank automatically.
+- *Pick comment*: random or in order (round robin). To have sent comments leave the bank, turn on *Automatically remove sent comments from the bank* under Advanced (off by default; always on in *Beep relentlessly*).
 
 **Content**: paste the comment bank, **one comment per line**, or *Load from .txt file* (UTF-8). Vietnamese diacritics and emoji are both typed with real keystrokes.
 
 **Advanced**
-- Beep only runs accounts with their own proxy; accounts without one are **skipped with a notice** — there is no option to run on the machine's real IP here.
+- *Only run accounts that have a proxy* (on by default): accounts without a proxy are **skipped with a notice**. Turn it off and those accounts run on the machine's real IP — keep that to a handful of accounts.
 - Automatic captcha solving and automatically stopping a locked account are always on.
 - *Automatically stop when captcha can't be solved*: one unsolved captcha stops the whole run.
 
@@ -134,9 +134,9 @@ username|password|2fa|email|pass_email|cookie|proxy
 - **START BEEPING**: the app asks for confirmation, then opens N windows (N = *Threads* in Settings), tiled on screen.
 - **STOP**: finishes the current step, then closes the browsers.
 
-**Reading results**: the bottom table shows each account's current phase (opening browser, checking session, logging in, **waiting for your code · countdown**, Beeping, closing), **Beep confirmed / sent**, the latest video, and any error.
+**Reading results**: the bottom table shows each account's current phase (opening browser, checking session, logging in, **waiting for your code · countdown**, Beeping, closing), **Sent / tried**, the latest video, and any error.
 
-> **Confirmed** means that after sending, the app read the page's comment list back and found that exact comment. A comment that was "sent" but not "confirmed" does **not** count as success. When TikTok acknowledges receipt but the comment doesn't show up, the app logs it as *unclear* along with a screenshot in the `diagnostics` folder.
+> A comment counts as **sent** when TikTok confirms it received it. If TikTok refuses it, it's an **error**; if TikTok doesn't answer, it's logged as **unclear** (counted neither as sent nor as an error). The app does **not** check whether the comment is publicly visible — TikTok may hide some accounts' comments from other people.
 
 ### 4. When TikTok asks for a verification code
 
@@ -151,18 +151,16 @@ For **mail.tm** mailboxes (and mail.tm's domains), the app reads the code itself
 
 | Field | Meaning |
 |---|---|
-| **Browser** | *Bundled Beep Browser* (default, anti-detection) or *your machine's Google Chrome*. |
+| **Browser** | *Bundled Beep Browser* (default, a separate profile per account) or *your machine's Google Chrome*. |
 | Timezone | only applies to Beep Browser; should match your proxies' location (`Asia/Ho_Chi_Minh`). |
 | chrome.exe path | only fill in to force a specific file. |
 | Threads | how many windows run at once. 3–5 is reasonable on a 16 GB machine. |
-| Window grid / size / scale | how windows are tiled on screen; keep the 0.5 scale so TikTok renders its desktop layout. |
 | Wait between opening two Chromes | seconds paused between opening two browser windows. |
-| Mute / headless / close when done | headless is not recommended: verification codes are hard to enter, and it's easier to get detected. |
 | **Backup captcha token** | the app uses the author's package first; when it runs out or expires, the app tells you and switches to the omocaptcha token you paste here. *Check* shows solves left and the expiry date for both. |
 
 ### 6. Supporting the author
 
-The **Support the author** button in the sidebar opens a banner explaining that contributions fund the author's AI budget for v2, along with a VietQR code (TPBank · TA NGOC TU · 0066 6777 888, note `Moi cafe Auto Beep Toptop` pre-filled) and how many solves are left on the author's captcha package (informational only, not the reason to give). Support is voluntary, with no perk attached.
+The **Support the author** button in the sidebar opens a banner explaining that the current build is a beta and a contribution is a small push toward finishing the official release, along with a VietQR code (TPBank · TA NGOC TU · 0066 6777 888, note `Moi cafe Auto Beep Toptop` pre-filled) and how many solves are left on the author's captcha package (informational only, not the reason to give). Support is voluntary, with no perk attached.
 
 ---
 
@@ -177,8 +175,11 @@ The app couldn't reach TikTok through the proxy (proxy error, timeout), so it dr
 **A proxy is both Live and "unknown".**
 "Unknown" means the IP-lookup service didn't answer in time; the app leaves the previous status alone. Check again in a few minutes.
 
-**Beep says "sent" but "confirmed" is 0.**
-The comment was typed and Enter was pressed, but reading the page back didn't find it. Open `%APPDATA%\AutoBeepTopTop\diagnostics` and look at the screenshot: usually TikTok is holding the comment for review, the video has comments off, or the account is restricted. The log records TikTok's own response (`api=0` means it was received).
+**"Sent / tried" shows more tried than sent.**
+A comment only counts as **sent** when TikTok confirms it received it. The difference is comments TikTok refused (error) or didn't answer (*unclear*) — usually the video has comments off, the account is restricted, or the network/proxy is flaky. The log records the reason for each comment; screenshots of failed steps are in `%APPDATA%\AutoBeepTopTop\diagnostics`.
+
+**The app says "sent" but other people don't see my comment.**
+"Sent" means TikTok confirmed it received the comment; the app does **not** check public visibility. Usually TikTok is **hiding that account's comments from everyone else** (only the account itself sees them). Check by opening the video with a different account or a private window. To reduce it: use accounts with real activity history, clean proxies, non-repetitive and not overly promotional content, and a slower Beep pace.
 
 **The browser window shows "Chrome is being controlled by automated test software"?**
 Beep Browser doesn't show that banner. If you chose your machine's Google Chrome and see it, switch back to Beep Browser in Settings.
@@ -197,3 +198,11 @@ Yes — `%APPDATA%\AutoBeepTopTop` isn't deleted on uninstall.
 
 **I need help.**
 Message the author on Facebook: https://www.facebook.com/100017717225379 — include a screenshot and the log text (Beep tab, the dark panel at the bottom).
+
+**Reporting a bug.**
+To help the author find the bug quickly, send (via Facebook above or by opening an [Issue](https://github.com/tuleader/auto-beep-toptop/issues)):
+1. The log: click the **Copy log** button and paste it into your message.
+2. The file `%APPDATA%\AutoBeepTopTop\fatal.log` (if present — the app writes it on a serious error).
+3. The newest few images in `%APPDATA%\AutoBeepTopTop\diagnostics` (sort by date modified).
+
+Look them over before sending: the log and screenshots may contain your TikTok account names.

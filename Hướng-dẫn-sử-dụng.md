@@ -80,14 +80,14 @@ Tick các tài khoản sẽ chạy. Mặc định chỉ tài khoản có proxy m
 - *Beep kết hợp biểu tượng cảm xúc*: thêm một emoji ngẫu nhiên vui vẻ hoặc tức giận cuối câu.
 - *Tự động tag chủ video*: thêm `@uid` đầu câu (chỉ khi Beep theo UID).
 - *Xem video / thả tym trước khi Beep*: tuỳ chọn tương tác thật trước khi gửi bình luận.
-- *Chọn câu*: ngẫu nhiên hoặc theo thứ tự (xoay vòng); câu đã gửi tự xoá khỏi kho.
+- *Chọn câu*: ngẫu nhiên hoặc theo thứ tự (xoay vòng). Muốn câu đã gửi tự rời kho thì bật *Tự xoá cmt đã gửi khỏi kho* ở mục Nâng cao (mặc định tắt).
 
 ### Cấu hình nội dung
 Dán kho câu, **mỗi dòng một câu**, hoặc *Nạp từ file .txt* (UTF-8). Tiếng Việt có dấu và emoji đều được gõ nguyên vẹn bằng bàn phím thật.
 
 ### Nâng cao
 - *Chỉ chạy tài khoản đã gắn proxy* (bật sẵn): tài khoản không có proxy bị **bỏ qua kèm thông báo**. Tắt đi thì tài khoản đó chạy bằng IP thật của máy — nên giữ không quá 10 tài khoản như vậy.
-- *Tự xoá cmt đã gửi khỏi kho*: câu rời kho ngay khi TikTok đã nhận yêu cầu đăng (chế độ *không ngừng nghỉ* luôn bật). *Tự xoá link/UID sau khi Beep thành công*: mục tiêu rời danh sách khi bình luận đọc lại được trên trang. Cả hai vẫn chạy khi bạn đang ở trang khác của app.
+- *Tự xoá cmt đã gửi khỏi kho* (mặc định tắt): câu rời kho ngay khi app gửi nó đi (chế độ *không ngừng nghỉ* luôn bật và không tắt được). *Tự xoá link/UID sau khi Beep thành công* (mặc định tắt): mục tiêu rời danh sách khi TikTok đã xác nhận nhận ít nhất một câu trên mục tiêu đó. Cả hai vẫn chạy khi bạn đang ở trang khác của app.
 - Sau khi Beep, trình duyệt **luôn ở lại đúng video vừa bình luận** từ … đến … giây (tối thiểu 3) rồi mới chuyển mục tiêu kế.
 - Tự giải captcha, tự dừng tài khoản bị khoá — bật sẵn.
 - *Tự động dừng khi captcha không giải được*: một captcha không qua được sẽ dừng cả đợt.
@@ -101,9 +101,9 @@ Dán kho câu, **mỗi dòng một câu**, hoặc *Nạp từ file .txt* (UTF-8)
 - **DỪNG**: kết thúc sau bước hiện tại, đóng trình duyệt.
 
 ### Đọc kết quả
-Bảng dưới cùng hiện từng tài khoản: pha đang làm (mở trình duyệt, kiểm tra phiên, đăng nhập, **chờ bạn nhập mã · đếm ngược**, đang Beep, đóng), **Beep xác nhận / gửi**, video gần nhất, lỗi.
+Bảng dưới cùng hiện từng tài khoản: pha đang làm (mở trình duyệt, kiểm tra phiên, đăng nhập, **chờ bạn nhập mã · đếm ngược**, đang Beep, đóng), **Đã gửi / thử**, video gần nhất, lỗi.
 
-> **Xác nhận** nghĩa là sau khi gửi, app đọc lại danh sách bình luận của trang và thấy đúng câu đó. Một câu "gửi" nhưng không "xác nhận" **không** được tính là thành công. Khi TikTok trả lời đã nhận nhưng câu chưa hiện, app ghi *không rõ* kèm ảnh chụp trong thư mục `diagnostics`.
+> Một câu tính là **đã gửi** khi TikTok xác nhận đã nhận. TikTok từ chối thì là **lỗi**; TikTok không trả lời thì ghi **không rõ** (không tính là đã gửi, cũng không tính là lỗi). App **không** kiểm tra bình luận có hiển thị công khai hay không — TikTok có thể ẩn bình luận của một số tài khoản với người khác (xem [[Câu hỏi thường gặp]]).
 
 ---
 
@@ -122,17 +122,15 @@ Với hộp thư **mail.tm** (và các domain của mail.tm), app tự đọc m�
 
 | Mục | Ý nghĩa |
 |---|---|
-| **Trình duyệt** | *Beep Browser đi kèm* (mặc định, chống phát hiện) hoặc *Google Chrome của máy*. |
+| **Trình duyệt** | *Beep Browser đi kèm* (mặc định, profile riêng cho từng tài khoản) hoặc *Google Chrome của máy*. |
 | Múi giờ | chỉ áp dụng cho Beep Browser; nên khớp vị trí proxy (`Asia/Ho_Chi_Minh`). |
 | Đường dẫn chrome.exe | chỉ điền khi muốn ép dùng một file cụ thể. |
 | Số luồng | số cửa sổ chạy cùng lúc. 3–5 là hợp lý cho máy 16 GB. |
-| Lưới cửa sổ / kích thước / tỷ lệ | cách xếp cửa sổ trên màn hình; giữ tỷ lệ 0.5 để TikTok hiện giao diện desktop. |
 | Chờ giữa hai lần mở | giây nghỉ giữa hai lần mở trình duyệt. |
-| Tắt tiếng / chạy ẩn / đóng khi xong | chạy ẩn không khuyến khích: khó nhập mã xác minh và dễ bị nhận ra. |
 | **Token captcha dự phòng** | app dùng gói của tác giả trước; khi gói hết lượt hoặc hết hạn, app báo và dùng token omocaptcha bạn dán ở đây. *Kiểm tra* hiện số lượt còn lại và ngày hết hạn của cả hai. |
 
 ---
 
 ## 6. Ủng hộ tác giả
 
-Nút **Ủng hộ tác giả** ở thanh bên mở banner giải thích: đóng góp là kinh phí để tác giả nuôi AI và ra mắt bản v2, kèm mã VietQR (TPBank · TA NGOC TU · 0066 6777 888, nội dung `Moi cafe Auto Beep Toptop` điền sẵn) và số lượt captcha còn lại của gói tác giả (thông tin tham khảo, không phải lý do ủng hộ). Ủng hộ là tự nguyện, không kèm quyền lợi.
+Nút **Ủng hộ tác giả** ở thanh bên mở banner giải thích: bản hiện tại là bản beta, đóng góp là một phần thúc đẩy để tác giả hoàn thiện bản chính thức; kèm mã VietQR (TPBank · TA NGOC TU · 0066 6777 888, nội dung `Moi cafe Auto Beep Toptop` điền sẵn) và số lượt captcha còn lại của gói tác giả (thông tin tham khảo, không phải lý do ủng hộ). Ủng hộ là tự nguyện, không kèm quyền lợi.

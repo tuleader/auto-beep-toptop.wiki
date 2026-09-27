@@ -9,8 +9,8 @@ App không vào được TikTok qua proxy (proxy lỗi, hết giờ) nên **khô
 **Proxy vừa Live vừa "không rõ".**
 "Không rõ" nghĩa là dịch vụ dò IP không trả lời kịp; app không đổi trạng thái cũ. Bấm kiểm tra lại sau vài phút.
 
-**Beep báo "gửi" nhưng "xác nhận" bằng 0.**
-Câu đã được gõ và Enter, nhưng đọc lại trang không thấy. Mở thư mục `%APPDATA%\AutoBeepTopTop\diagnostics` xem ảnh chụp: thường là TikTok giữ bình luận để duyệt, video tắt bình luận, hoặc tài khoản bị hạn chế. Nhật ký ghi câu trả lời của TikTok (`api=0` là đã nhận).
+**Cột "Đã gửi / thử" có số "thử" lớn hơn số "đã gửi".**
+Một câu chỉ tính là **đã gửi** khi TikTok xác nhận đã nhận. Phần chênh lệch là các câu TikTok từ chối (lỗi) hoặc không trả lời (*không rõ*) — thường do video tắt bình luận, tài khoản bị hạn chế, hoặc mạng/proxy chập chờn. Nhật ký ghi lý do từng câu; ảnh chụp các bước lỗi nằm trong `%APPDATA%\AutoBeepTopTop\diagnostics`.
 
 **Cửa sổ trình duyệt hiện "Chrome đang bị kiểm soát bởi phần mềm tự động"?**
 Beep Browser không hiện dòng này. Nếu bạn chọn Google Chrome của máy và thấy dòng đó, hãy chuyển về Beep Browser trong Cài đặt.
@@ -30,10 +30,19 @@ Còn, vì thư mục `%APPDATA%\AutoBeepTopTop` không bị xoá khi gỡ.
 **Tôi cần hỗ trợ.**
 Nhắn Facebook: https://www.facebook.com/100017717225379 — kèm ảnh màn hình và nội dung nhật ký (tab Beep, khung đen dưới cùng).
 
-## App báo "đã ghi nhận" nhưng người khác không thấy bình luận?
+**Báo lỗi.**
+Để tác giả tìm ra lỗi nhanh, gửi kèm (qua Facebook ở trên hoặc mở [Issue](https://github.com/tuleader/auto-beep-toptop/issues)):
+1. Nhật ký: bấm nút **Sao chép log** rồi dán vào tin nhắn.
+2. File `%APPDATA%\AutoBeepTopTop\fatal.log` (nếu có — app ghi vào đây khi gặp lỗi nghiêm trọng).
+3. Vài ảnh mới nhất trong thư mục `%APPDATA%\AutoBeepTopTop\diagnostics` (sắp xếp theo ngày sửa đổi).
 
-Đây là TikTok **ẩn bình luận của tài khoản đó với mọi người khác** (chỉ chính chủ nhìn thấy), không phải app gửi hỏng.
-Đo ngày 25/09/2026 trên cùng một video: tài khoản "farm" gửi xong, app đọc lại thấy, tổng bình luận trong phiên của nó tăng
+Trước khi gửi, xem qua nội dung: nhật ký và ảnh chụp có thể chứa tên tài khoản TikTok của bạn.
+
+## App báo "đã gửi" nhưng người khác không thấy bình luận?
+
+"Đã gửi" nghĩa là TikTok xác nhận đã nhận câu đó; app **không** kiểm tra bình luận có hiển thị công khai hay không. Nếu người
+khác không thấy, thường là TikTok **ẩn bình luận của tài khoản đó với mọi người khác** (chỉ chính chủ nhìn thấy), không phải app gửi hỏng.
+Đo ngày 25/09/2026 trên cùng một video: tài khoản "farm" gửi xong, chính nó vẫn thấy câu của mình, tổng bình luận trong phiên của nó tăng
 318→319, nhưng tài khoản khác mở video vẫn thấy 318 và không có câu đó; tài khoản thật gửi thì tổng tăng 317→318 và ai cũng thấy.
 
 Cách nhận biết: mở video bằng **một tài khoản khác** (hoặc trình duyệt ẩn danh) và tìm câu vừa gửi. Cách giảm: dùng tài khoản
