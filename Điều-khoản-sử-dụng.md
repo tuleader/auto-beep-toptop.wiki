@@ -1,6 +1,6 @@
 # Điều khoản sử dụng Auto Beep TopTop
 
-Phiên bản: 2026-09-27.5
+Phiên bản: 2026-09-27.6
 
 Điều khoản này là thoả thuận giữa bạn ("Người dùng") và tác giả phần mềm Auto Beep TopTop ("Tác giả") về việc sử dụng phần mềm Auto Beep TopTop ("Phần mềm"). Bạn cần đọc kỹ toàn bộ nội dung. Bằng cách nhấn "Đồng ý", bạn xác nhận đã đọc, hiểu và chấp thuận. Nếu không đồng ý, Phần mềm sẽ đóng lại và bạn không được sử dụng.
 
@@ -54,7 +54,7 @@ Bạn chịu hoàn toàn trách nhiệm trước pháp luật về nội dung b�
 ## 6. Trách nhiệm và luật áp dụng
 
 - Phần mềm miễn phí và được cung cấp "như hiện tại": Tác giả không bảo đảm Phần mềm chạy liên tục, không lỗi, hay đạt một kết quả cụ thể; Phần mềm có thể ngừng hoạt động khi TikTok thay đổi giao diện hoặc chính sách.
-- Trong phạm vi pháp luật cho phép, Tác giả không chịu trách nhiệm về thiệt hại phát sinh từ việc dùng Phần mềm (mất tài khoản, mất dữ liệu, bị nền tảng xử phạt…). Bạn tự chịu trách nhiệm về cách bạn dùng Phần mềm và nội dung bạn tạo ra.
+- Tác giả cam kết Phần mềm không chứa virus, mã độc, phần mềm gián điệp hay mã theo dõi, và không tự tải hay chạy mã từ nguồn nào khác ngoài bộ cài bạn đã tải. Bộ cài chưa ký số nên Windows SmartScreen có thể cảnh báo; đó là cảnh báo mặc định cho phần mềm chưa ký, không phải kết luận có mã độc.
 - Đóng góp qua mục "Ủng hộ tác giả" là tự nguyện, không phải khoản thanh toán mua Phần mềm hay dịch vụ và không được hoàn lại. Hỗ trợ được cung cấp qua Facebook của Tác giả theo khả năng, không cam kết thời gian phản hồi.
 - Tác giả có thể cập nhật Phần mềm hoặc điều khoản này; phiên bản mới được ghi số hiệu, công bố trên GitHub và xem được trong Phần mềm. Tiếp tục dùng Phần mềm là chấp thuận phiên bản mới; không đồng ý thì dừng dùng và gỡ Phần mềm.
 - Điều khoản này theo pháp luật Việt Nam; tranh chấp được giải quyết bằng thương lượng trước, không được thì tại Toà án có thẩm quyền tại Việt Nam. Bản tiếng Việt là bản có giá trị.
